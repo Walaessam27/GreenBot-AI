@@ -1,0 +1,17 @@
+{
+  "name": "Greenhouse-Robot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "axios": "^1.22.0",
+    "lucide-react": "^1.89.0",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5"
+  }
+}
