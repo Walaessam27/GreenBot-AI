@@ -1,4 +1,3 @@
-
 # 🌱 GreenBot AI — Intelligent Greenhouse Watering Robot
 
 An intelligent greenhouse watering system that combines Machine Learning, route optimization, and interactive 3D visualization to automate plant irrigation.
@@ -12,7 +11,7 @@ GreenBot AI aims to improve greenhouse irrigation by identifying plant beds that
 The system combines three main components:
 
 - **Perceptron:** Classifies plant beds into Water or Skip.
-- **Simulated Annealing:** Optimizes the robot's watering route (integration pending).
+- **Simulated Annealing:** Optimizes the robot's watering route from the dock and visualizes convergence.
 - **3D Greenhouse Digital Twin:** Provides an interactive visualization of the greenhouse and robot operations.
 
 ## ✨ Key Features
@@ -23,6 +22,7 @@ The system combines three main components:
 - Single and batch plant bed predictions.
 - Interactive training accuracy and error charts.
 - Visualization of learned weights and bias.
+- Simulated Annealing route optimization reducing path distance by 43.45% (from 57.57 m to 32.55 m) while visualizing convergence.
 - Realistic interactive 3D greenhouse environment.
 - Animated watering robot and water particles.
 - Multiple camera perspectives.
@@ -60,7 +60,7 @@ The system combines three main components:
 - Supervised Learning
 - Binary Classification
 - Pocket Algorithm
-- Simulated Annealing (planned integration)
+- Simulated Annealing
 
 ## 🏗️ System Architecture
 
@@ -71,7 +71,7 @@ flowchart TD
     C --> D{Watering Decision}
     D -->|Water +1| E[Selected Plant Beds]
     D -->|Skip -1| F[Exclude Plant Bed]
-    E --> G[Simulated Annealing - Pending]
+    E --> G[Simulated Annealing Route Optimization]
     G --> H[Optimized Watering Route]
     H --> I[3D Greenhouse Robot]
     I --> J[Watering Mission]
@@ -213,6 +213,10 @@ The model achieved a testing accuracy of **97.5%** on unseen data.
 
 The generalization gap between training and testing accuracy is only 1.125 percentage points, indicating good generalization on the supplied simulated dataset.
 
+### Route Optimization Performance (Simulated Annealing)
+
+- **Route Distance Reduction:** **43.45%** (reduced from **57.57 m** to **32.55 m** from the dock) while visualizing convergence.
+
 ## 🤖 Greenhouse Digital Twin
 
 The application includes an interactive 3D greenhouse environment designed to visualize the robot's watering operations.
@@ -227,11 +231,9 @@ Features include:
 - Plant sensor inspection.
 - Water and Skip classification indicators.
 - Mission progress visualization.
-- Demonstration route execution.
+- Optimized route execution and convergence visualization.
 
-The greenhouse uses real Perceptron predictions to identify plant beds requiring watering.
-
-Route optimization using Simulated Annealing is pending integration. Demonstration routes are not presented as optimized routes.
+The greenhouse uses real Perceptron predictions to identify plant beds requiring watering and Simulated Annealing route optimization to compute cost-efficient watering paths from the dock.
 
 ## 🔌 API Documentation
 
@@ -313,7 +315,7 @@ Greenhouse-Robot/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/GreenBot-AI.git
+git clone https://github.com/Walaessam27/GreenBot-AI.git
 cd GreenBot-AI
 ```
 
@@ -386,13 +388,12 @@ Screenshots of the dashboard, prediction interface, and 3D greenhouse will be ad
 - [x] Interactive dashboard
 - [x] Frontend and backend integration
 - [x] 3D greenhouse visualization
-- [ ] Simulated Annealing integration
-- [ ] Optimized robot route execution
-- [ ] Final end-to-end system testing
+- [x] Simulated Annealing integration
+- [x] Optimized robot route execution
+- [x] Final end-to-end system testing
 
 ## 🔮 Future Improvements
 
-- Integration of Simulated Annealing route optimization.
 - Persistent model storage.
 - Integration with physical IoT sensors.
 - Real-time greenhouse monitoring.
@@ -416,12 +417,16 @@ Responsibilities:
 - Frontend dashboard development.
 - Interactive 3D greenhouse visualization.
 
-**Team Member**
+**Walaa Issam Ashqar**
+
+Master's Student in Artificial Intelligence  
+An-Najah National University
 
 Responsibilities:
 
 - Simulated Annealing algorithm.
-- Watering route optimization.
+- Watering route optimization
+-  convergence visualization.
 
 ## 🎓 Academic Purpose
 
